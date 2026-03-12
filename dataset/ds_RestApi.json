@@ -1,0 +1,12 @@
+{
+	"name": "ds_RestApi",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_RestApi",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "RestResource",
+		"schema": []
+	}
+}
